@@ -15,6 +15,8 @@
 - [6주차]()
 
 ## 📑 회의록
-- [데일리 스크럼]()
-- [기획 회의]()
-- [멘토링]()
+- [데일리 스크럼](https://silly-squid-e4b.notion.site/12fa06a9266280daaef6dde5d279dad0?pvs=4)
+- [기획 회의](https://silly-squid-e4b.notion.site/12fa06a9266280d59d66fb494b833685?pvs=4)
+- [멘토링](http://silly-squid-e4b.notion.site)
+
+## 🧐 기술 문서

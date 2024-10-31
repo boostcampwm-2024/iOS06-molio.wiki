@@ -17,7 +17,7 @@
 
 ## 📱 개발 관련 기록
 - 프로덕트 백로그
-- 디자인
+- [디자인](https://www.figma.com/design/AUazDR6Oe91jGPGnFhrXal/MOLIO?node-id=0-1&t=jwFgZQx9em5Wm07w-1)
 - 발표 자료
 
 ## 🧐 기술 문서

@@ -18,6 +18,6 @@
 ## 📱 개발 관련 기록
 - 프로덕트 백로그
 - [디자인](https://www.figma.com/design/AUazDR6Oe91jGPGnFhrXal/MOLIO?node-id=0-1&t=jwFgZQx9em5Wm07w-1)
-- 발표 자료
+- [발표 자료](https://silly-squid-e4b.notion.site/8aeef07cb6cf4a6393f7c1dcc959b8ac?pvs=4)
 
 ## 🧐 기술 문서

@@ -1,6 +1,10 @@
 ## 🗂️ 문서
 - [📖 그라운드 룰](https://github.com/boostcampwm-2024/ios06-molio/wiki/%F0%9F%93%96-%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C%EB%A3%B0)
 - [💻 개발 규칙](https://silly-squid-e4b.notion.site/12da06a926628000b18ec72def7595af?pvs=4)
+- [⚒️ 기술 스택](https://github.com/boostcampwm-2024/iOS06-molio/wiki/%E2%9A%92%EF%B8%8F-%EA%B8%B0%EC%88%A0-%EC%8A%A4%ED%83%9D)
+- [🧾 프로덕트 백로그](https://docs.google.com/spreadsheets/d/1p8e3e6c9WyIofqZT2aQDQMp1xxFY0lfWEmnBTzNCwyc/edit?gid=0#gid=0)
+- [🎨 디자인](https://www.figma.com/design/AUazDR6Oe91jGPGnFhrXal/MOLIO?node-id=0-1&t=jwFgZQx9em5Wm07w-1)
+- [🎤 발표 자료](https://silly-squid-e4b.notion.site/8aeef07cb6cf4a6393f7c1dcc959b8ac?pvs=4)
 
 ## 📅 주간 계획서
 - 1주차
@@ -15,9 +19,5 @@
 - [기획 회의](https://silly-squid-e4b.notion.site/12fa06a9266280d59d66fb494b833685?pvs=4)
 - [멘토링](http://silly-squid-e4b.notion.site)
 
-## 📱 개발 관련 기록
-- 프로덕트 백로그
-- [디자인](https://www.figma.com/design/AUazDR6Oe91jGPGnFhrXal/MOLIO?node-id=0-1&t=jwFgZQx9em5Wm07w-1)
-- [발표 자료](https://silly-squid-e4b.notion.site/8aeef07cb6cf4a6393f7c1dcc959b8ac?pvs=4)
 
 ## 🧐 기술 문서

@@ -7,12 +7,11 @@
 - [🎤 발표 자료](https://silly-squid-e4b.notion.site/8aeef07cb6cf4a6393f7c1dcc959b8ac?pvs=4)
 
 ## 📅 주간 계획서
-- 1주차
-- 2주차
-- 3주차
-- 4주차
-- 5주차
-- 6주차
+- [1주차 주간 계획서](https://south-petunia-a75.notion.site/1-682faa62047f4af8ab60a9bec9d45ad0?pvs=4)
+- [2주차 주간 계획서](https://south-petunia-a75.notion.site/2-91be77a1b921453ebfafc9e09690cf83?pvs=4)
+- [3주차 주간 계획서](https://south-petunia-a75.notion.site/3-90999ade9df64a799882ecda618a9a20?pvs=4)
+- [4주차 주간 계획서](https://south-petunia-a75.notion.site/4-cde3109a203b4da69bf2bc0a8328d39e?pvs=4)
+- [5주차 주간 계획서](https://south-petunia-a75.notion.site/5-9a48b33f0f0349839b1ef83a6044d017?pvs=4)
 
 ## 📑 회의록
 - [데일리 스크럼](https://silly-squid-e4b.notion.site/12fa06a9266280daaef6dde5d279dad0?pvs=4)

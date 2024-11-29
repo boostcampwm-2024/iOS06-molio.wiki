@@ -5,6 +5,13 @@
 - [🧾 프로덕트 백로그](https://docs.google.com/spreadsheets/d/1p8e3e6c9WyIofqZT2aQDQMp1xxFY0lfWEmnBTzNCwyc/edit?gid=0#gid=0)
 - [🎨 디자인](https://www.figma.com/design/AUazDR6Oe91jGPGnFhrXal/MOLIO?node-id=0-1&t=jwFgZQx9em5Wm07w-1)
 - [🎤 발표 자료](https://silly-squid-e4b.notion.site/8aeef07cb6cf4a6393f7c1dcc959b8ac?pvs=4)
+- [📉 불명예의 전당](https://south-petunia-a75.notion.site/14bea1bf11af817da1d5e9b9ea9b94d4?pvs=4)
+
+## 🧐 기술 문서
+- [트러블 슈팅](https://south-petunia-a75.notion.site/14bea1bf11af81d9bc80d5734b74b791?pvs=4)
+- [기술 공유](https://south-petunia-a75.notion.site/14bea1bf11af8105b81dc2406497442f?pvs=4)
+- [의사 결정 과정](https://south-petunia-a75.notion.site/14bea1bf11af81759537c8fecf903fa8?pvs=4)
+
 
 ## 📅 주간 계획서
 - [1주차 주간 계획서](https://south-petunia-a75.notion.site/1-682faa62047f4af8ab60a9bec9d45ad0?pvs=4)
@@ -18,5 +25,3 @@
 - [기획 회의](https://silly-squid-e4b.notion.site/12fa06a9266280d59d66fb494b833685?pvs=4)
 - [멘토링](http://silly-squid-e4b.notion.site)
 
-
-## 🧐 기술 문서

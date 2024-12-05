@@ -19,7 +19,7 @@
 - [XcodeGen](https://south-petunia-a75.notion.site/XcodeGen-14bea1bf11af8131acece4df0c3c5318?pvs=4)
 - [git stash](https://south-petunia-a75.notion.site/Git-Stash-14bea1bf11af814d949fe8bb1e4488f7?pvs=4)
 - [의존성 역전](https://south-petunia-a75.notion.site/x-14bea1bf11af817ba5aadc7c4446cdcc?pvs=4)
-- [github action](https://south-petunia-a75.notion.site/Github-Action-14bea1bf11af81609ea5fab78b45e783?pvs=4)
+- [Github Action](https://south-petunia-a75.notion.site/Github-Action-14bea1bf11af81609ea5fab78b45e783?pvs=4)
 - [Draft PR](https://south-petunia-a75.notion.site/Draft-Pull-Request-14bea1bf11af81229c16f2b36885a1b9?pvs=4)
 - [git 액기스](https://south-petunia-a75.notion.site/Git-14bea1bf11af8109b7affd48a4ba7cba?pvs=4)
 

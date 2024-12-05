@@ -34,6 +34,7 @@
 - [Github Action CI 테스트가 너무 오래 걸리는 문제](https://www.notion.so/Github-Action-CI-14bea1bf11af81a5b1f2c2d30be34b0c)
 - [플레이리스트 선택 화면 데이터 표시 문제](https://www.notion.so/6f22b0d31f8343cc8ae19aefdc656613)
 - [main에서 추천 노래 반복 재생이 되지 않는 문제](https://www.notion.so/main-PlaylistDetailView-main-734ac28592b541e69aacf2b6501ee57f)
+- [CGAffineTransform - rotation](https://www.notion.so/CGAffineTransform-rotation-30c730aa8cf048fca384a36ab1062911)
 
 
 ## 📅 주간 계획서

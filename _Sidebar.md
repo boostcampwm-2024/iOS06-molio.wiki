@@ -28,13 +28,13 @@
 - [git 액기스](https://south-petunia-a75.notion.site/Git-14bea1bf11af8109b7affd48a4ba7cba?pvs=4)
 
 ## 🐜 트러블 슈팅
-- [API 병렬 처리로 성능 최적화](https://www.notion.so/API-14bea1bf11af818dbe62e4ffd2b60a65)
-- [서로 다른 모듈끼리 프로토콜을 확장해서 채택하는 경우](https://www.notion.so/14bea1bf11af81f184caf517c5a22c33)
-- [Spotify API 요청 횟수 제한](https://www.notion.so/Spotify-API-14bea1bf11af81faaacfeb4e29496116)
-- [Github Action CI 테스트가 너무 오래 걸리는 문제](https://www.notion.so/Github-Action-CI-14bea1bf11af81a5b1f2c2d30be34b0c)
-- [플레이리스트 선택 화면 데이터 표시 문제](https://www.notion.so/6f22b0d31f8343cc8ae19aefdc656613)
-- [main에서 추천 노래 반복 재생이 되지 않는 문제](https://www.notion.so/main-PlaylistDetailView-main-734ac28592b541e69aacf2b6501ee57f)
-- [새로운 카드를 받아올 때, 이전 카드가 보여요](https://www.notion.so/14bea1bf11af81b28317dcfcbfe40e77)
+- [TaskGroup 기반 병렬처리로 성능 최적화](https://www.notion.so/API-14bea1bf11af818dbe62e4ffd2b60a65)
+- [@retroactive로 테스트 타겟의 소급적 프로토콜 채택 경고 해결](https://www.notion.so/14bea1bf11af81f184caf517c5a22c33)
+- [Spotify 추천 API의 엄격한 Rate Limit으로 인한 MusicKit 마이그레이션](https://www.notion.so/Spotify-API-14bea1bf11af81faaacfeb4e29496116)
+- [Github Actions iOS 테스트 병목현상 yeetd로 해결](https://www.notion.so/Github-Action-CI-14bea1bf11af81a5b1f2c2d30be34b0c)
+- [CoreData 조회 시 predicate 초기화 누락으로 인한 부분 데이터 로딩 개선](https://www.notion.so/6f22b0d31f8343cc8ae19aefdc656613)
+- [화면 전환 시 Observer 해제로 음악 재생 버그 수정](https://www.notion.so/main-PlaylistDetailView-main-734ac28592b541e69aacf2b6501ee57f)
+- [카드 Swipe 애니메이션과 데이터 업데이트 타이밍 불일치 해결](https://www.notion.so/14bea1bf11af81b28317dcfcbfe40e77)
 
 
 ## 📅 주간 계획서

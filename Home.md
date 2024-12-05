@@ -13,7 +13,7 @@
 - [애플에서 제공하는 API `MusicKit`](https://south-petunia-a75.notion.site/MusicKit-14bea1bf11af8192b6a8f52b51e7a21d?pvs=4)
 - [이벤트의 흐름을 명확하게 하기 위한 `Input-Output` 뷰모델](https://south-petunia-a75.notion.site/UIkit-MVVM-14bea1bf11af81cba2fdfd8c8b0d97ec?pvs=4)
 - [데이터 스트림 처리를 위한 `Combine Operator`](https://www.notion.so/Combine-operator-14bea1bf11af81498987cf205dde4ebd?pvs=4)
-- [플레이리스트를 저장하는 로컬에 저장하기 위해 사용한 `CoreData`](https://south-petunia-a75.notion.site/CoreData-14bea1bf11af81b683b3fc2baa496f1c?pvs=4)
+- [플레이리스트를 로컬에 저장하기 위해 사용한 `CoreData`](https://south-petunia-a75.notion.site/CoreData-14bea1bf11af81b683b3fc2baa496f1c?pvs=4)
 - [인증을 위한 `OAuth2`](https://south-petunia-a75.notion.site/OAuth2-14bea1bf11af817da858f3adf11be79a?pvs=4)
 - [비동기 작업을 병렬 처리하는 `TaskGroup`](https://south-petunia-a75.notion.site/TaskGroup-14bea1bf11af817797e0f048591d51ae?pvs=4)
 - [장르 필터들을 보기 좋게 해주는 `SwiftUI Layout`](https://south-petunia-a75.notion.site/SwiftUI-Layout-14bea1bf11af81f4959ae73c1f54938a?pvs=4)

@@ -30,9 +30,9 @@
 - [서로 다른 모듈끼리 프로토콜을 확장해서 채택하는 경우 발생하는 경고](https://south-petunia-a75.notion.site/retroactive-14bea1bf11af81f184caf517c5a22c33?pvs=4)
 - [Spotify API의 요청 횟수 제한 문제](https://south-petunia-a75.notion.site/Spotify-API-Rate-Limit-MusicKit-14bea1bf11af81faaacfeb4e29496116?pvs=4)
 - [Github Action의 CI 테스트가 너무 오래 걸리는 문제 해결하기](https://south-petunia-a75.notion.site/Github-Actions-iOS-yeetd-14bea1bf11af81a5b1f2c2d30be34b0c?pvs=4)
-- [플레이리스트 선택 화면의 데이터가 제대로 표시되지 않는 문제](https://south-petunia-a75.notion.site/CoreData-predicate-6f22b0d31f8343cc8ae19aefdc656613?pvs=4)
+- [플레이리스트 선택 화면의 데이터가 제대로 표시되지 않는 문제 해결하기](https://south-petunia-a75.notion.site/CoreData-predicate-6f22b0d31f8343cc8ae19aefdc656613?pvs=4)
 - [화면 전환 시 음악 재생 순서가 맞지 않는 문제 해결하기](https://south-petunia-a75.notion.site/Observer-734ac28592b541e69aacf2b6501ee57f?pvs=4)
-- [카드 Swipe 애니메이션과 데이터 업데이트 타이밍 불일치 해결](https://south-petunia-a75.notion.site/Swipe-14bea1bf11af81b28317dcfcbfe40e77?pvs=4)
+- [카드 Swipe 애니메이션과 데이터 업데이트 타이밍이 맞지 않는 문제 해결하기](https://south-petunia-a75.notion.site/Swipe-14bea1bf11af81b28317dcfcbfe40e77?pvs=4)
 
 
 ## 📅 주간 계획서

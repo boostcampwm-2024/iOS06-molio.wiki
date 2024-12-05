@@ -45,5 +45,4 @@
 - [5주차 주간 계획서](https://south-petunia-a75.notion.site/5-9a48b33f0f0349839b1ef83a6044d017?pvs=4)
 
 ## 📑 회의록
-- [데일리 스크럼](https://silly-squid-e4b.notion.site/12fa06a9266280daaef6dde5d279dad0?pvs=4)
-- [기획 회의](https://silly-squid-e4b.notion.site/12fa06a9266280d59d66fb494b833685?pvs=4)
+- [회의록](https://south-petunia-a75.notion.site/14bea1bf11af8108bbc7d4b9f19c4e60?pvs=4)

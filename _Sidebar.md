@@ -14,7 +14,21 @@
 - [Combine Operator](https://www.notion.so/Combine-operator-14bea1bf11af81498987cf205dde4ebd?pvs=4)
 - [CoreData](https://south-petunia-a75.notion.site/CoreData-14bea1bf11af81b683b3fc2baa496f1c?pvs=4)
 - [OAuth2](https://south-petunia-a75.notion.site/OAuth2-14bea1bf11af817da858f3adf11be79a?pvs=4)
-- [TaskGroup]
+- [TaskGroup](https://south-petunia-a75.notion.site/TaskGroup-14bea1bf11af817797e0f048591d51ae?pvs=4)
+- [SwiftUI Layout](https://south-petunia-a75.notion.site/SwiftUI-Layout-14bea1bf11af81f4959ae73c1f54938a?pvs=4)
+- [Haptic Feedback](https://south-petunia-a75.notion.site/Haptic-Feedback-14bea1bf11af814eb26dcf95a8c7d91c?pvs=4)
+- [Combine](https://south-petunia-a75.notion.site/Combine-14bea1bf11af81cd9d6eef6715e9691f?pvs=4)
+- [XcodeGen](https://south-petunia-a75.notion.site/XcodeGen-14bea1bf11af8131acece4df0c3c5318?pvs=4)
+- [git stash](https://south-petunia-a75.notion.site/Git-Stash-14bea1bf11af814d949fe8bb1e4488f7?pvs=4)
+- [의존성 역전](https://south-petunia-a75.notion.site/x-14bea1bf11af817ba5aadc7c4446cdcc?pvs=4)
+- [3주차 마클](https://south-petunia-a75.notion.site/3-14bea1bf11af810c964ffd168ffe004f?pvs=4)
+- [4주차 마클](https://south-petunia-a75.notion.site/4-14bea1bf11af814c8567e91d4d57046c?pvs=4)
+- [git flow](https://south-petunia-a75.notion.site/GitFlow-14bea1bf11af8132a969e290ed085fec?pvs=4)
+- [github action](https://south-petunia-a75.notion.site/Github-Action-14bea1bf11af81609ea5fab78b45e783?pvs=4)
+- [Draft PR](https://south-petunia-a75.notion.site/Draft-Pull-Request-14bea1bf11af81229c16f2b36885a1b9?pvs=4)
+- [git 액기스](https://south-petunia-a75.notion.site/Git-14bea1bf11af8109b7affd48a4ba7cba?pvs=4)
+- [5주차 마클](https://south-petunia-a75.notion.site/5-14bea1bf11af810d9576f9f8179feac5?pvs=4)
+- [CGAffineTransform](https://south-petunia-a75.notion.site/CGAffineTransform-rotation-f00c8ec6db9b4b86ae17c8361038cf36?pvs=4)
 
 ## 🐜 트러블 슈팅
 - [트러블 슈팅](https://south-petunia-a75.notion.site/14bea1bf11af81d9bc80d5734b74b791?pvs=4)

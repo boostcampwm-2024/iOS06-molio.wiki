@@ -7,9 +7,8 @@
 - [🎤 발표 자료](https://silly-squid-e4b.notion.site/8aeef07cb6cf4a6393f7c1dcc959b8ac?pvs=4)
 - [📉 불명예의 전당](https://south-petunia-a75.notion.site/14bea1bf11af817da1d5e9b9ea9b94d4?pvs=4)
 
-## 🧐 기술 문서
+## 트러블 슈팅
 - [트러블 슈팅](https://south-petunia-a75.notion.site/14bea1bf11af81d9bc80d5734b74b791?pvs=4)
-- [기술 공유](https://south-petunia-a75.notion.site/14bea1bf11af8105b81dc2406497442f?pvs=4)
 - [의사 결정 과정](https://south-petunia-a75.notion.site/14bea1bf11af81759537c8fecf903fa8?pvs=4)
 
 

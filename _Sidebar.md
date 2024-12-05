@@ -5,8 +5,6 @@
 - [🧾 프로덕트 백로그](https://docs.google.com/spreadsheets/d/1p8e3e6c9WyIofqZT2aQDQMp1xxFY0lfWEmnBTzNCwyc/edit?gid=0#gid=0)
 - [🎨 디자인](https://www.figma.com/design/AUazDR6Oe91jGPGnFhrXal/MOLIO?node-id=0-1&t=jwFgZQx9em5Wm07w-1)
 - [🎤 발표 자료](https://silly-squid-e4b.notion.site/8aeef07cb6cf4a6393f7c1dcc959b8ac?pvs=4)
-- [📉 불명예의 전당](https://south-petunia-a75.notion.site/14bea1bf11af817da1d5e9b9ea9b94d4?pvs=4)
-- [👨🏼‍🏫 멘토님 피드백](https://south-petunia-a75.notion.site/14bea1bf11af81708084f426b3ff454a?pvs=4)
 
 ## 🧐 기술 공유
 - [스포티파이 API](https://south-petunia-a75.notion.site/Spotify-API-14bea1bf11af81d08b67ca740efc3b46?pvs=4)

@@ -12,7 +12,7 @@
 - [스포티파이 API](https://south-petunia-a75.notion.site/Spotify-API-14bea1bf11af81d08b67ca740efc3b46?pvs=4)
 - [MusicKit](https://south-petunia-a75.notion.site/MusicKit-14bea1bf11af8192b6a8f52b51e7a21d?pvs=4)
 - [UIKit과 Input-Output](https://south-petunia-a75.notion.site/UIkit-MVVM-14bea1bf11af81cba2fdfd8c8b0d97ec?pvs=4)
-- [Combine Operator](https://www.notion.so/Combine-operator-14bea1bf11af81498987cf205dde4ebd?pvs=4)
+- [Combine Operator](https://south-petunia-a75.notion.site/Combine-Operator-14bea1bf11af81498987cf205dde4ebd?pvs=4)
 - [CoreData](https://south-petunia-a75.notion.site/CoreData-14bea1bf11af81b683b3fc2baa496f1c?pvs=4)
 - [OAuth2](https://south-petunia-a75.notion.site/OAuth2-14bea1bf11af817da858f3adf11be79a?pvs=4)
 - [TaskGroup](https://south-petunia-a75.notion.site/TaskGroup-14bea1bf11af817797e0f048591d51ae?pvs=4)

@@ -25,7 +25,7 @@
 - [브랜치 전략 `git flow`](https://south-petunia-a75.notion.site/GitFlow-14bea1bf11af8132a969e290ed085fec?pvs=4)
 - [CI를 위한 `github action`](https://south-petunia-a75.notion.site/Github-Action-14bea1bf11af81609ea5fab78b45e783?pvs=4)
 - [작업 중인 코드를 공유하기 위한 `Draft PR`](https://south-petunia-a75.notion.site/Draft-Pull-Request-14bea1bf11af81229c16f2b36885a1b9?pvs=4)
-- [`git 액기스`](https://south-petunia-a75.notion.site/Git-14bea1bf11af8109b7affd48a4ba7cba?pvs=4)
+- [간단히 알아보는 `git 액기스`](https://south-petunia-a75.notion.site/Git-14bea1bf11af8109b7affd48a4ba7cba?pvs=4)
 
 ## 🐜 트러블 슈팅
 - [API 병렬 처리로 성능 최적화](https://www.notion.so/API-14bea1bf11af818dbe62e4ffd2b60a65)
